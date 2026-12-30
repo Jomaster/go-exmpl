@@ -1,0 +1,23 @@
+# Конфигурация сервера
+server:
+  port: 8080
+  host: "localhost"
+
+# Настройки базы данных
+database:
+  path: "./data/app.db"
+
+# Настройки шаблонов
+templates:
+  dir: "./templates"
+  ext: ".html"
+
+# Статические файлы
+static:
+  dir: "./static"
+  prefix: "/static/"
+
+# Логирование
+logging:
+  level: "info"  # debug, info, warn, error
+  file: "./logs/app.log"
